@@ -1,0 +1,11 @@
+bscs26103_ict_log.txt
+Task1: I went to GitHub web and just simply created a repo I made sure to have the add readme file option checked..
+Task2: On notepad I created file name api_keys.txt to hold all my working keys 
+Task3: I went to groq(link added in manual) signed up using google made an api key and copy pasted it on api_keys.txt according to the instructions 
+Task4: Went to pinecone and done a similar job as before signed up got an api key copy pasted on api_keys.txt 
+Task5: Opened cloudflare link given in manual signed up there followed instructions and copy pasted my account id and apikey on api_keys.txt and I noted the model that was being used 
+Task6: Uploaded notebook given in lab and copied it on collab entered all my api keys where they were asked 
+Task7: Uploaded deep learning pdf on collab and ran the model with 500 chunks and 50 overlap 
+Task8: Tried promting but it showed error went to cloudflare and made new api no use went to groq and tried rerunning same issue
+Task9: Regardless of errors I made 3 indexes on pinecone by modifying chunks and overlap and index name on my notebook 
+Task10: Made a docs doc and pasted some screenshots there....
