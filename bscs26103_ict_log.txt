@@ -9,3 +9,19 @@ Task7: Uploaded deep learning pdf on collab and ran the model with 500 chunks an
 Task8: Tried promting but it showed error went to cloudflare and made new api no use went to groq and tried rerunning same issue
 Task9: Regardless of errors I made 3 indexes on pinecone by modifying chunks and overlap and index name on my notebook 
 Task10: Made a docs doc and pasted some screenshots there....
+
+Attempt 2 starting from scratch 
+
+Task1: Repo was already made so did nothing with it rn 
+Task2: removed all keys from api_keys.txt 
+Task3: made a new groq api key 
+Task4: made a new pinecome key 
+Task5: made new keys id and api on cloudflare 
+Task6: uploaded the notebook on colab copied it and renamed it … entered all the keys too
+Task7: ran all cells and uploaded deep learning booklet
+Task8: Chatbot is working successfully uploading screenshots to docs file... asked the chat bot a couple of questions 
+Task9: Modified chunks , overlap and index name on colab and created 2 more indexes asked those chatbots questions too and posted ss too on docs
+Task10: Completed the docs file 
+
+
+Heading to upload files on repo 
